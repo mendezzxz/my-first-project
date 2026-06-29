@@ -1,0 +1,142 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html{
+    font-family: 'secundario';
+    color: aliceblue;
+    width: 100%;
+    height: 100%;
+}
+
+ h1{
+    font-family: 'h1fonte';
+    color: black;
+}
+
+#logo1{
+    width: 80px;
+    height: 80px;
+    border-radius: 45px;  
+    padding-bottom: 10px;
+    padding-left: 10px;
+
+}
+
+header{
+    width: 100%;
+    display: flex;
+    padding-top: 15px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+}
+
+.ul1{
+    display: flex;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.445);
+    border-radius: 10px;
+
+}
+
+.atalho{
+    padding: 7px;
+    backdrop-filter: blur(10px);
+    outline: none;
+    font-family:'secundario';
+    color: black;
+}
+.atalho:hover{
+    color:whitesmoke;
+    background-color: black;
+    border-radius: 10px;
+}
+
+main{
+  display: flex;
+  flex-direction: column;
+}
+
+#sobre{
+    padding-left:30px ;
+    padding-top: 30px;
+
+    justify-items: space-between;
+    padding-right: 0px;
+}
+
+#prop{
+    padding-left: 100px;
+    margin-bottom: 50px;
+    margin-right: 100px;
+    width: 800px;
+    height: 400px;
+}
+
+#divsobre{
+    display: flex;
+}
+
+#contato{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    margin-left: 40px;
+    padding-top: 40px;
+    margin-bottom: 40px;
+}
+
+.listacatalogo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;;
+    justify-content: center;
+}
+
+.itemdalista{
+    position: relative;
+     overflow: hidden;
+}
+
+.paragrafodalista{
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: 1s;
+    opacity: 0;
+
+}
+
+.itemdalista:hover .paragrafodalista{
+    opacity: 1;
+    top: 50%;
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.itemdalista:hover{
+   transform: scale(1.05);
+   
+}
+
+.h1catalogo{
+   justify-self: center; 
+   padding-top: 20px;
+   padding-bottom: 20px;
+}
+
+.h1catalogo p{
+    padding-top: 0%;
+}
+
+a {
+    outline: none;
+    color:aliceblue
+}
+
+a:hover{
+    color: black;
+}
